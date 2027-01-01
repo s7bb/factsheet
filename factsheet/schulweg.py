@@ -62,7 +62,7 @@ API_SCHULFERIEN = "https://openholidaysapi.org/SchoolHolidays"
 MIN_FERIEN_PRO_JAHR = 5
 
 QUELLE_API = "OpenHolidays API"
-FERIEN_STAND = "2026-08-05"
+FERIEN_STAND = "2027-01-01"
 QUELLE_TABELLE = f"hinterlegte Tabelle (Stand {FERIEN_STAND})"
 
 # Erzeugt mit tools/refresh_ferien.py aus der OpenHolidays-API.
@@ -93,8 +93,15 @@ FERIEN = [
     ("2028-10-30", "2028-11-03"),   # Herbstferien
     ("2028-11-22", "2028-11-22"),   # Buß- und Bettag
     ("2028-12-23", "2029-01-05"),   # Weihnachtsferien
+    ("2029-02-12", "2029-02-16"),   # Frühjahrsferien
+    ("2029-03-26", "2029-04-06"),   # Osterferien
+    ("2029-05-22", "2029-06-01"),   # Pfingstferien
+    ("2029-07-30", "2029-09-10"),   # Sommerferien
+    ("2029-10-29", "2029-11-02"),   # Herbstferien
+    ("2029-11-21", "2029-11-21"),   # Buß- und Bettag
+    ("2029-12-24", "2030-01-04"),   # Weihnachtsferien
 ]
-FERIEN_ABGEDECKT = ("2025-08-01", "2028-12-31")
+FERIEN_ABGEDECKT = ("2025-08-01", "2029-12-31")
 
 
 def ferien_api(von, bis, timeout=15):
